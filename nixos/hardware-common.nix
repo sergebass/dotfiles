@@ -168,6 +168,7 @@ in {
       hddtemp  # HDD temperature measurement tools
       hdparm  # Tool to get/set ATA/SATA drive parameters under Linux
       hwinfo  # Hardware detection tool from openSUSE
+      jmtpfs  # FUSE filesystem for MTP devices like Android phones
       lm_sensors  # Onboard sensor measurement tools
       lshw  # Provide detailed information on the hardware configuration of the machine
       nvme-cli  # NVM-Express user space tooling for Linux
