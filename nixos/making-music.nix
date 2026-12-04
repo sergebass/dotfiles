@@ -4,6 +4,7 @@
 
   imports = [
     ./common.nix  # Common configuration shared by all of our NixOS systems
+    ./scarlett.nix  # Focusrite Scarlett drivers, services and tools
   ];
 
   environment = {
