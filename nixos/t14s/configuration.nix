@@ -146,6 +146,10 @@ in {
     xserver = {
       # videoDrivers = [ "amdgpu" ];
     };
+
+    # Plasma 6 Wayland is broken on this machine currently, so fall back to X11 for now
+    # displayManager.defaultSession = "plasmax11";
+    displayManager.defaultSession = "lxqt";
   };
 
   # We still want to have Vim available even though we use Neovim as our main editor
