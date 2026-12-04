@@ -40,6 +40,7 @@ in {
       lldb  # LLVM debugger
       llvmPackages.clangUseLLVM  # C language family frontend for LLVM (wrapper script)
       llvmPackages.mlir  # Multi-Level IR Compiler Framework
+      ltrace  # Library call tracer
       lua-language-server  # Language server that offers Lua language support
       meld  # Visual diff and merge tool
       nixd  # Feature-rich Nix language server interoperating with C++ nix
