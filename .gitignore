@@ -50,3 +50,6 @@ tags.temp
 
 # Do not persist command history in a public-facing repo
 .config/nushell/history.txt
+
+# MPD secrets
+password.conf
