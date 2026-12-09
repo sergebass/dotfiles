@@ -249,13 +249,13 @@
     dna = diff --name-only HEAD
 
     ; diff unstaged files (including submodules)
-    d = diff --submodule=diff
+    d = diff --stat --patch --submodule=diff
     ; diff staged files (including submodules)
-    ds = diff --submodule=diff --staged
+    ds = d --staged
     ; diff all changes (staged and not yet) (including submodules)
-    da = diff --submodule=diff HEAD
+    da = d HEAD
     ; diff all changes (staged and not yet) (including submodules) against the upstream branch
-    du = diff --submodule=diff @{u}
+    du = d @{u}
 
     ; diff unstaged files (including submodules) using difftool
     dt = difftool -t nvim --submodule=diff
