@@ -163,6 +163,12 @@
           ${config.system.nixos.version}
         '';
       };
+
+      # Symlink /run/current-system/sw/share to /etc/sergii/share (for quicker typing)
+      "sergii/share" = {
+        source = "/run/current-system/sw/share";
+        mode = "symlink";
+      };
     };
   };
 }
