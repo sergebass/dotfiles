@@ -38,5 +38,15 @@
     ] ++ [
       # Experimental packages (a separate list to make it easier to exclude from commits)
     ];
+
+    etc = {
+      # Symlink MIDI soundbanks into /etc to make them easily accessible system-wide.
+      # (Ardour requires explicitly configuring soundbanks for AceFluidSynth, for example)
+      "sergii/soundfonts" = {
+        # source = "${pkgs.soundfont-fluid}/share/soundfonts";
+        source = "/run/current-system/sw/share/soundfonts";
+        mode = "symlink";
+      };
+    };
   };
 }
